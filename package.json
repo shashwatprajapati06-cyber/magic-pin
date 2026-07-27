@@ -1,28 +1,12 @@
 {
-  "name": "magicpin-ai-challenge",
+  "name": "magicpin-bot",
   "version": "1.0.0",
-  "description": "",
   "main": "server.js",
-  "directories": {
-    "example": "examples"
-  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/shashwatprajapati06-cyber/Magic-pin.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/shashwatprajapati06-cyber/Magic-pin/issues"
-  },
-  "homepage": "https://github.com/shashwatprajapati06-cyber/Magic-pin#readme",
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^4.19.2",
+    "serverless-http": "^3.2.0"
   }
 }
